@@ -11,7 +11,7 @@
     font: (
       "New Computer Modern Math",
       (
-        name: "RIT Rachana",
+        name: "Rachana",
         covers: regex("[ഀ-ൿ]"),
       ),
     ),
