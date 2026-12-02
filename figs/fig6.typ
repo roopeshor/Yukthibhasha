@@ -3,7 +3,7 @@
 #set page(width: auto, height: auto, margin: 5pt, fill: none)
 #set text(font: "Rachana", size: 23pt)
 
-#let fig6 = cetz.canvas(length: 10pt, {
+#let fig6 = cetz.canvas(length: 20pt, {
   import cetz.draw: *
 	grid((0, 0), (20, 16))
 	line((15, 0), (15, 16), stroke: 1.5pt)
